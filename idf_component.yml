@@ -1,0 +1,13 @@
+version: "1.0.0"
+license: "Apache-2.0"
+description: "AXP2101 Power Management Unit component for ESP-IDF version 5.5.0+ using a C++ class"
+url: "https://www.elrebo.de/index.php/2026/12/07/esp_axp2101_pmu/"
+issues: "https://github.com/elrebo-de/esp_axp2101_pmu/issues"
+repository: "https://github.com/elrebo-de/esp_axp2101_pmu.git"
+maintainers:
+  - Christoph Oberle <christoph.oberle@elrebo.de>
+files:
+  use_gitignore: true
+dependencies:
+  idf: ">=5.5.0"
+  elrebo-de/i2c_master: ~1.1.6

@@ -1,0 +1,7 @@
+version: 1.0.0
+dependencies:
+  idf: '>=5.5.0'
+  espressif/m5stack_core_2: ^3.0.1
+  elrebo-de/esp_axp2101_pmu:
+    version: "1.0.0"
+    override_path: '../../../' # three levels up, pointing to the directory with the component itself
